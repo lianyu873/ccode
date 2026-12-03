@@ -1,3 +1,5 @@
+/*最大子段和
+P1115*/
 #include <stdio.h>
 int main()
 {
